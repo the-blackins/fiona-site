@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Fiona</title>
+<meta name="description" content="What data Fiona accesses, where it is stored, which services process it, and how to revoke access.">
+<style>
+  :root {
+    --bg: #fbfbfc;
+    --surface: #ffffff;
+    --ink: #16181d;
+    --ink-soft: #4d5560;
+    --rule: #e2e5ea;
+    --accent: #2f5680;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101318;
+      --surface: #171b21;
+      --ink: #e6e9ee;
+      --ink-soft: #a2abb8;
+      --rule: #262c35;
+      --accent: #85aed8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 5rem;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 38rem; margin: 0 auto; }
+  h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 .4rem; letter-spacing: -.01em; }
+  .updated { color: var(--ink-soft); font-size: .875rem; margin: 0 0 2.25rem; }
+  h2 { font-size: 1.0625rem; margin: 2.25rem 0 .6rem; }
+  p { margin: 0 0 1rem; color: var(--ink-soft); }
+  ul { margin: 0 0 1rem; padding-left: 1.2rem; color: var(--ink-soft); }
+  li { margin-bottom: .4rem; }
+  a { color: var(--accent); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: .875em;
+    color: var(--ink);
+  }
+  table { border-collapse: collapse; width: 100%; margin: 0 0 1rem; font-size: .9375rem; }
+  th, td { text-align: left; padding: .55rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { color: var(--ink); font-weight: 600; }
+  td { color: var(--ink-soft); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 1.15rem 1.35rem;
+    margin: 1.75rem 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    font-size: .875rem;
+    color: var(--ink-soft);
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Fiona · Last updated 27 August 2026</p>
+
+  <p>
+    Fiona is a personal task-scheduling assistant used through
+    Telegram and connected to Google Calendar. It is a private tool used by its
+    owner, not a public service. This policy describes exactly what it accesses,
+    where that data goes, and how to stop it.
+  </p>
+
+  <h2>Data it accesses</h2>
+  <ul>
+    <li>
+      <strong>Google Calendar events</strong> — via the
+      <code>calendar.events</code> scope only. It reads existing events to find
+      free time and avoid clashes, and creates or updates events for tasks you
+      confirm. It cannot create or delete calendars, and it has no access to
+      Gmail, Drive, Contacts, Photos, or any other Google service.
+    </li>
+    <li>
+      <strong>Messages you send it on Telegram</strong> — the tasks you describe,
+      your answers to its check-ins, and the reasons you give when something did
+      not get done.
+    </li>
+  </ul>
+
+  <h2>Data it stores</h2>
+  <p>
+    Tasks, their estimated and actual durations, the times proposed and confirmed,
+    and a record of check-in answers. This is stored in a database on a private
+    server controlled by the owner, and backed up off-site in encrypted form.
+  </p>
+
+  <h2>Services that process this data</h2>
+  <p>
+    The assistant does not operate in isolation, and this section is the part
+    worth reading closely.
+  </p>
+  <table>
+    <tr>
+      <th>Service</th>
+      <th>What it receives</th>
+    </tr>
+    <tr>
+      <td>Google Calendar</td>
+      <td>Event reads and writes, as described above.</td>
+    </tr>
+    <tr>
+      <td>Google Gemini API</td>
+      <td>
+        The text of your messages and relevant calendar event titles and times,
+        in order to interpret what you are asking for. This runs on the paid
+        tier, where Google states that submitted data is not used to train its
+        models.
+      </td>
+    </tr>
+    <tr>
+      <td>Telegram</td>
+      <td>
+        All messages between you and the assistant, as the platform carrying the
+        conversation, subject to Telegram's own privacy policy.
+      </td>
+    </tr>
+    <tr>
+      <td>Backup storage provider</td>
+      <td>
+        Encrypted backup files only. Data is encrypted on the server before it is
+        uploaded, so the provider cannot read its contents.
+      </td>
+    </tr>
+  </table>
+
+  <div class="card">
+    <p>
+      <strong>Your data is not sold, shared for advertising, or used for
+      analytics</strong>, and it is not made available to anyone other than the
+      services listed above, each of which receives only what it needs to do its
+      job.
+    </p>
+  </div>
+
+  <h2>How long it is kept</h2>
+  <ul>
+    <li>
+      <strong>Task and scheduling history</strong> — kept for as long as the
+      assistant is in use. This history is what allows it to notice patterns over
+      time, which is a core purpose of the tool.
+    </li>
+    <li>
+      <strong>Records of requests sent to the language model</strong> — kept for
+      90 days, then deleted.
+    </li>
+  </ul>
+
+  <h2>Security</h2>
+  <ul>
+    <li>Access to Google is limited to the narrowest scope that works: calendar events only.</li>
+    <li>The assistant responds to exactly one Telegram account. Messages from any other account are discarded without being processed.</li>
+    <li>Credentials are stored on the server with access restricted to the account that runs the service.</li>
+    <li>Backups are encrypted before leaving the server.</li>
+  </ul>
+
+  <h2>Revoking access</h2>
+  <p>
+    You can withdraw the assistant's access to your Google Calendar at any time,
+    without needing the assistant itself, at
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+    Access stops immediately. Data already stored can be deleted on request using
+    the contact below.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    If what the assistant does with data changes, this page is updated and the
+    date at the top changes with it.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about this policy, or requests to delete stored data:
+    <a href="mailto:samichealakinyoola99@gmail.com">samichealakinyoola99@gmail.com</a>
+  </p>
+
+  <footer>
+    <a href="index.html">← Fiona</a>
+  </footer>
+</main>
+</body>
+</html>
